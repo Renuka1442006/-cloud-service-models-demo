@@ -1,1 +1,3 @@
-﻿My Cloud Computing Assignment
+My Cloud Computing Assignment
+This file is updated directly from GitHub.
+SaaS demonstration completed successfully.
